@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>FunctionMaxLength:DelayedActionHandler.kt$DelayedActionHandler$fun createActionRunnableWithYourCode(action: (() -> Unit)?)</ID>
+    <ID>ParameterListWrapping:Logger.kt$Logger$(String, String)</ID>
+    <ID>ParameterListWrapping:Logger.kt$Logger$(activity: AppCompatActivity? = null, fragment: Fragment? = null, viewModel: ViewModel? = null, useCase: Class&lt;*>? = null, worker: KClass&lt;*>? = null, message: String)</ID>
+    <ID>ParameterListWrapping:Logger.kt$Logger$(activity: AppCompatActivity? = null, fragment: Fragment? = null, viewModel: ViewModel? = null, useCase: Class&lt;*>? = null, worker: KClass&lt;*>? = null, message: String, throwable: Throwable? = null)</ID>
+    <ID>ParameterListWrapping:Logger.kt$Logger$(activity: AppCompatActivity? = null, fragment: Fragment? = null, viewModel: ViewModel? = null, worker: KClass&lt;*>? = null, useCase: Class&lt;*>? = null, message: String)</ID>
+    <ID>ParameterListWrapping:Logger.kt$Logger$(activity: AppCompatActivity?, fragment: Fragment?, viewModel: ViewModel?, useCase: Class&lt;*>?, worker: KClass&lt;*>?, message: String)</ID>
+    <ID>ParameterListWrapping:Logger.kt$Logger$(destination: (String, String) -> Unit, activity: AppCompatActivity? = null, fragment: Fragment? = null, viewModel: ViewModel? = null, useCase: Class&lt;*>? = null, worker: KClass&lt;*>? = null, message: String)</ID>
+  </CurrentIssues>
+</SmellBaseline>

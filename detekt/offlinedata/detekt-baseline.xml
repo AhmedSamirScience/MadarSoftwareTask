@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>FunctionMaxLength:NetworkModuleOfflineData.kt$NetworkModuleOfflineData$@Provides @Singleton fun provideLoginServiceFactoryOffline(serviceFactory: ServiceFactory): AuthApi</ID>
+    <ID>FunctionMaxLength:NetworkModuleOfflineData.kt$NetworkModuleOfflineData$@Provides @Singleton fun provideNetworkDataSourceOffline( loginService: AuthApi, gson: Gson, errorMessageProvider: ErrorMessageProvider, ): NetworkDataSource&lt;AuthApi></ID>
+  </CurrentIssues>
+</SmellBaseline>

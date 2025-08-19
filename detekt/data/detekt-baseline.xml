@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>FunctionMaxLength:CoroutineModule.kt$CoroutineModule$@Provides @Singleton @Named(DISPATCHER_DEFAULT_TAG) fun provideDispatcherCoroutineDispatcher(): CoroutineDispatcher</ID>
+    <ID>FunctionMaxLength:DataStoreModule.kt$DataStoreModule$@Provides @Singleton fun provideEncryptedPreferencesDataStoreManager( @ApplicationContext context: Context, ): EncryptedPreferencesDataStoreManager</ID>
+    <ID>FunctionMaxLength:InterceptorsModule.kt$InterceptorsModule$@Provides @Singleton @Named(LOGGING_INTERCEPTOR_TAG) fun provideOkHttpLoggingInterceptor(): Interceptor</ID>
+  </CurrentIssues>
+</SmellBaseline>
